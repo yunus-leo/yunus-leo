@@ -74,7 +74,7 @@ Google BigQuery and SQL, followed by data cleaning, validation,
 exploratory analysis, statistical evaluation, and
 visualization using Python.
 
-**Tech Stack:** Python · SQL · Pandas  · BigQuery · MySQL ·
+**Tech Stack:** Python · SQL · Pandas  · BigQuery ·
 Matplotlib · Plotly
 
 🔗 **[Explore the Full Project](https://github.com/yunus-leo/ethereum-30-day-network-analysis)**
