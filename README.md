@@ -1,4 +1,4 @@
-# Hi, I'm Yunusa 👋
+# Hi, I'm Yunusa
 
 ### Blockchain Data Analyst | On-Chain Analytics | DeFi Research
 
@@ -15,7 +15,7 @@ data-driven decisions.
 
 ---
 
-## 🔧 Technical Skills
+##  Technical Skills
 
 **Programming & Querying**
 - Python
