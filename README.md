@@ -17,7 +17,7 @@ data-driven decisions.
 
 ##  Technical Skills
 
-**Programming & Querying**
+**Languages**
 - Python
 - SQL
 
